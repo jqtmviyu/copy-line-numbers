@@ -1,8 +1,8 @@
 {
   "name": "copy-line-numbers",
   "displayName": "Copy Line Numbers",
-  "description": "Copy the current selection with its file path and line numbers as AI-ready context.",
-  "version": "0.1.0",
+  "description": "Copy the file path and line range of the current selection as AI-ready context.",
+  "version": "0.1.1",
   "publisher": "jqtmviyu",
   "author": "jqtmviyu",
   "license": "MIT",

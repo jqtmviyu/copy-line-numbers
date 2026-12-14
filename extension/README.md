@@ -1,16 +1,16 @@
 # Copy Line Numbers
 
-Copy the current selection as AI-ready context: a file path with line range, followed by a fenced code block.
+Copy the file path and line range of the current selection as AI-ready context.
 
 Accessible through right-click menu items in the editor window, or via the Command Palette (Ctrl+Shift+P / ⇧⌘P).
 
 ## Commands
 
 - **Copy Line Numbers** (`copy-line-numbers.relative`)
-  - Output: `relative/path/to/file:start-end` followed by a code block containing the selected lines
+  - Output: `relative/path/to/file:start-end`
 
 - **Copy Line Numbers (Absolute)** (`copy-line-numbers.absolute`)
-  - Output: `absolute/path/to/file:start-end` followed by a code block containing the selected lines
+  - Output: `absolute/path/to/file:start-end`
 
 Both commands copy the primary selection only. With no selection, the line under the cursor is copied. Untitled files and files outside the workspace are ignored.
 
@@ -18,25 +18,15 @@ Both commands copy the primary selection only. With no selection, the line under
 
 #### relative path
 
-`````markdown
+```markdown
 src/utils/auth.js:43-46
-````
-function isExpired(token) {
-  return token.exp <= Date.now();
-}
-````
-`````
+```
 
 #### absolute path
 
-`````markdown
+```markdown
 /workspace/project/src/utils/auth.js:43-46
-````
-function isExpired(token) {
-  return token.exp <= Date.now();
-}
-````
-`````
+```
 
 ## Attribution
 

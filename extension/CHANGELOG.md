@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Output only `path:start-end`; the selected code block is no longer included
+
 ## 0.1.0
 
 - Rename the extension to **Copy Line Numbers** (package `copy-line-numbers`); command IDs are now `copy-line-numbers.relative` and `copy-line-numbers.absolute`
