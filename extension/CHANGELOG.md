@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0
+
+- Rename the extension to **Copy Line Numbers** (package `copy-line-numbers`); command IDs are now `copy-line-numbers.relative` and `copy-line-numbers.absolute`
+- Remove `Copy: Path` and `Copy: Path (Absolute)`
+- Copy only the primary selection; multi-cursor and multi-selection are no longer merged
+
 ## 0.0.5
 
 - Limit selection copying to the active file while keeping multi-selection support within that file

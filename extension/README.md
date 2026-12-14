@@ -1,69 +1,42 @@
-# Copy: Path and Selection
+# Copy Line Numbers
 
-Copy current file paths or selected code as AI-ready context with absolute or relative paths.
+Copy the current selection as AI-ready context: a file path with line range, followed by a fenced code block.
 
 Accessible through right-click menu items in the editor window, or via the Command Palette (Ctrl+Shift+P / ⇧⌘P).
 
 ## Commands
 
-- **Copy: Path** (`copy-relative-path-and-line-numbers.relative-path`)
-  - Output: `relative/path/to/file`
+- **Copy Line Numbers** (`copy-line-numbers.relative`)
+  - Output: `relative/path/to/file:start-end` followed by a code block containing the selected lines
 
-- **Copy: Path (Absolute)** (`copy-relative-path-and-line-numbers.absolute-path`)
-  - Output: `absolute/path/to/file`
+- **Copy Line Numbers (Absolute)** (`copy-line-numbers.absolute`)
+  - Output: `absolute/path/to/file:start-end` followed by a code block containing the selected lines
 
-- **Copy: Selection** (`copy-relative-path-and-line-numbers.relative-selection`)
-  - Output: starts with a blank line, then `relative/path/to/file:start-end` followed by a code block containing the selected lines
-  - Supports multi-cursor and multi-selection within the active file; non-contiguous selections are output as separate blocks
-  - Ignores untitled files and files outside the workspace
+Both commands copy the primary selection only. With no selection, the line under the cursor is copied. Untitled files and files outside the workspace are ignored.
 
-- **Copy: Selection (Absolute)** (`copy-relative-path-and-line-numbers.absolute-selection`)
-  - Output: starts with a blank line, then `absolute/path/to/file:start-end` followed by a code block containing the selected lines
+### Example
 
-### Example (Copy: Selection)
+#### relative path
 
-#### contiguous selection (relative)
-
-````markdown
-
+`````markdown
 src/utils/auth.js:43-46
-```
+````
 function isExpired(token) {
   return token.exp <= Date.now();
 }
-```
 ````
+`````
 
-#### contiguous selection (absolute)
+#### absolute path
 
-````markdown
-
+`````markdown
 /workspace/project/src/utils/auth.js:43-46
-```
+````
 function isExpired(token) {
   return token.exp <= Date.now();
 }
-```
 ````
-
-#### multiple selections
-
-````markdown
-
-src/utils/auth.js:10-12
-```
-function getUser() {
-  return currentUser;
-}
-```
-
-src/utils/auth.js:20-22
-```
-function logout() {
-  currentUser = null;
-}
-```
-````
+`````
 
 ## Attribution
 

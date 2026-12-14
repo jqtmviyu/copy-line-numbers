@@ -1,18 +1,18 @@
 {
-  "name": "copy-relative-path-and-line-numbers",
-  "displayName": "Copy: Path and Selection",
-  "description": "Copy current file paths or selected code as AI-ready context with absolute or relative paths. Supports multi-cursor and multi-selection within the active file.",
-  "version": "0.0.7",
+  "name": "copy-line-numbers",
+  "displayName": "Copy Line Numbers",
+  "description": "Copy the current selection with its file path and line numbers as AI-ready context.",
+  "version": "0.1.0",
   "publisher": "jqtmviyu",
   "author": "jqtmviyu",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jqtmviyu/copy-relative-path-and-selection.git"
+    "url": "https://github.com/jqtmviyu/copy-line-numbers.git"
   },
-  "homepage": "https://github.com/jqtmviyu/copy-relative-path-and-selection#readme",
+  "homepage": "https://github.com/jqtmviyu/copy-line-numbers#readme",
   "bugs": {
-    "url": "https://github.com/jqtmviyu/copy-relative-path-and-selection/issues"
+    "url": "https://github.com/jqtmviyu/copy-line-numbers/issues"
   },
   "icon": "images/icon.png",
   "extensionKind": [
@@ -25,55 +25,39 @@
     "copy",
     "file path",
     "line number",
-    "clipboard"
+    "clipboard",
+    "ai",
+    "context"
   ],
   "categories": [
     "Other"
   ],
   "activationEvents": [
     "onStartupFinished",
-    "onCommand:copy-relative-path-and-line-numbers.absolute-selection",
-    "onCommand:copy-relative-path-and-line-numbers.relative-selection",
-    "onCommand:copy-relative-path-and-line-numbers.absolute-path",
-    "onCommand:copy-relative-path-and-line-numbers.relative-path"
+    "onCommand:copy-line-numbers.relative",
+    "onCommand:copy-line-numbers.absolute"
   ],
   "main": "./extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "copy-relative-path-and-line-numbers.relative-path",
-        "title": "Copy: Path"
+        "command": "copy-line-numbers.relative",
+        "title": "Copy Line Numbers"
       },
       {
-        "command": "copy-relative-path-and-line-numbers.absolute-path",
-        "title": "Copy: Path (Absolute)"
-      },
-      {
-        "command": "copy-relative-path-and-line-numbers.relative-selection",
-        "title": "Copy: Selection"
-      },
-      {
-        "command": "copy-relative-path-and-line-numbers.absolute-selection",
-        "title": "Copy: Selection (Absolute)"
+        "command": "copy-line-numbers.absolute",
+        "title": "Copy Line Numbers (Absolute)"
       }
     ],
     "menus": {
       "editor/context": [
         {
-          "command": "copy-relative-path-and-line-numbers.relative-path",
-          "group": "copyRelativePath@1"
+          "command": "copy-line-numbers.relative",
+          "group": "copyLineNumbers@1"
         },
         {
-          "command": "copy-relative-path-and-line-numbers.relative-selection",
-          "group": "copyRelativePath@2"
-        },
-        {
-          "command": "copy-relative-path-and-line-numbers.absolute-path",
-          "group": "copyRelativePath@3"
-        },
-        {
-          "command": "copy-relative-path-and-line-numbers.absolute-selection",
-          "group": "copyRelativePath@4"
+          "command": "copy-line-numbers.absolute",
+          "group": "copyLineNumbers@2"
         }
       ]
     }

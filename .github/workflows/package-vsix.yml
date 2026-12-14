@@ -38,7 +38,7 @@ jobs:
           fi
 
           VERSION="${TAG_VERSION:-$PACKAGE_VERSION}"
-          FILE_NAME="copy-relative-path-and-selection-v${VERSION}.vsix"
+          FILE_NAME="copy-line-numbers-v${VERSION}.vsix"
 
           echo "package_version=$PACKAGE_VERSION" >> "$GITHUB_OUTPUT"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
